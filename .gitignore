@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+# Node
+node_modules/
+# Secrets / local config
+.env
+.env.*
+*.key
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Generated output
+*.mid
+!examples/*.mid
+out/
